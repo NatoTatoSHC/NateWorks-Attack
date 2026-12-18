@@ -177,7 +177,7 @@ const config = {
     height: 600, // Height of the game canvas (default: 600)
     backgroundColor: '#00b3ff', // Background color (default: '#000000')
 
-    parent: '', // HTML element where the game will be placed (default: '')
+    parent: 'game', // HTML element where the game will be placed (default: '')
 
     scene: [Game], // An array of scenes to load (default: [])
 
